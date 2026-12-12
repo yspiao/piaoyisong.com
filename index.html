@@ -701,6 +701,7 @@
     }
 
     .work-detail .view-body {
+      position: relative;
       margin-top: -216px;
     }
 
@@ -713,14 +714,25 @@
       border-bottom-color: #0687f5;
     }
 
-    .work-back {
-      display: inline-block;
-      margin-bottom: 28px;
+    #works .page-content a:hover,
+    .work-detail .view-body a:not(.work-back):hover {
+      border-bottom-color: #0687f5;
+    }
+
+ .view-body a.work-back {
+      position: absolute;
+      top: -84px;
+      left: -150px;
       font-family: "IM Fell English SC", Georgia, serif;
-      font-size: 13px;
+      font-size: 14px;
       letter-spacing: 0.08em;
       color: var(--ink-3);
       border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .view-body a.work-back:hover {
+      color: var(--ink);
     }
 
     .work-back:hover {
@@ -757,6 +769,11 @@
       .work-detail .view-body {
         margin-left: 0;
         margin-top: 0;
+      }
+      .work-back {
+        position: static;
+        display: inline-block;
+        margin-bottom: 24px;
       }
     }
 
@@ -1455,8 +1472,7 @@
           <div class="work-notes">
             <p>Con Anima is a musical work composed for violin and live electronics. From a structural perspective, the piece seeks to explore and experiment with the conflicts and instability among rhythm, repetition, musical transformation, and visual illusion. By processing audio signals captured via microphone, it achieves real-time pitch shifting and voice layering, aiming to render the acoustic instrument and the electronic component inseparable. While the title Con Anima might initially evoke the familiar musical expression marking "with lively energy," in this work it draws more explicitly on its original Italian meaning—"with soul." This concept is reflected not only in the emotional character of the music, but also in the profound interaction between the performer and the responsive electronic system.</p>
             <p class="work-footnote">
-              June 10th, 2025<br />
-              Plimpton Shattuck Black Box Theatre, Boston, USA
+  
             </p>
           </div>
         </div>
@@ -1471,8 +1487,7 @@
             <p>The piece was inspired by the ancient rabbit pattern consisting of three hares in a circle with interlocked ears. Its meaning is apparently not explained in contemporary written sources from any of the medieval cultures where it is found, though it is thought to have a range of symbolic or mystical associations with fertility and the lunar cycle. When used in Christian churches, it is presumed to be a symbol of the Trinity; in Buddhism, it is a symbol of the chain of reincarnation. Its origins and original significance are uncertain, as are the reasons why it appears throughout both Asian and European cultures.</p>
             <p>For me, the three-hare pattern is a symbol of the chain of reincarnation in Buddhism, so I want to make a piece that is always changing with subtle differences, yet never stops. The whole piece is made in Max/MSP entirely with real-time generated sounds and filters. Therefore, each time this piece is performed, it will be a little bit different while still remaining similar. The piece can be performed on its own, or include an improvised "playing part" for a performer who can trigger sounds and spatialization through the control panel to add improvised elements into the performance.</p>
             <p class="work-footnote">
-              May 20, 2024<br />
-              Paiknam Concert Hall, Seoul, Korea
+  
             </p>
           </div>
         </div>
@@ -1500,10 +1515,9 @@
           </p>
           <div class="work-notes">
             <p>Even though there is only one instrumental performer on stage, I treat the fixed media part also as a “player” to communicate with the cello, therefore I named this piece DUO</p>
-            <p>Don't for heaven's sake, be afraid of talking nonsense! But you must pay attention to your nonsense.</p>
+            <p style="margin-top: 2.75em;">- Don't for heaven's sake, be afraid of talking nonsense! But you must pay attention to your nonsense.</p>
             <p class="work-footnote">
-              May 9th, 2022<br />
-              Paiknam Concert Hall, Seoul, Korea
+            
             </p>
           </div>
         </div>
@@ -1883,7 +1897,7 @@
             <div class="cv-row">
               <div class="cv-year">2026</div>
               <div class="cv-detail">
-                <strong><a href="https://tcseq.vercel.app" target="_blank" rel="noopener">Project 01</a></strong>
+                <strong><a href="https://tcseq.vercel.app" target="_blank" rel="noopener">#1 TCSEQ</a></strong>
                 <div class="cv-sub">Timbre classification sequencer</div>
               </div>
             </div>
@@ -1892,7 +1906,7 @@
             <div class="cv-row">
               <div class="cv-year">2026</div>
               <div class="cv-detail">
-                <strong><a href="https://yspiao.github.io/micruler/" target="_blank" rel="noopener">Project 02</a></strong>
+                <strong><a href="https://yspiao.github.io/micruler/" target="_blank" rel="noopener">#2 Micruler</a></strong>
                 <div class="cv-sub">Microtonal tool</div>
               </div>
             </div>
@@ -1901,7 +1915,7 @@
             <div class="cv-row">
               <div class="cv-year">2026</div>
               <div class="cv-detail">
-                <strong><a href="https://yspiao.github.io/adaptars/" target="_blank" rel="noopener">Project 03</a></strong>
+                <strong><a href="https://yspiao.github.io/adaptars/" target="_blank" rel="noopener">#3 Adaptar</a></strong>
                 <div class="cv-sub">Adaptar</div>
               </div>
             </div>
@@ -1910,7 +1924,7 @@
             <div class="cv-row">
               <div class="cv-year">2026</div>
               <div class="cv-detail">
-                <strong><a href="https://yspiao.github.io/KITH/" target="_blank" rel="noopener">Project 04</a></strong>
+                <strong><a href="https://yspiao.github.io/KITH/" target="_blank" rel="noopener">#4 KITH</a></strong>
                 <div class="cv-sub">Kithara</div>
               </div>
             </div>
@@ -1919,7 +1933,7 @@
             <div class="cv-row">
               <div class="cv-year">2026</div>
               <div class="cv-detail">
-                <strong><a href="https://yspiao.github.io/sketch/" target="_blank" rel="noopener">Project 05</a></strong>
+                <strong><a href="https://yspiao.github.io/sketch/" target="_blank" rel="noopener">#5 Sketch</a></strong>
                 <div class="cv-sub">Sketching and music notation tool</div>
               </div>
             </div>
