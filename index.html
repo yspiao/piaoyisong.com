@@ -927,12 +927,21 @@
     }
 
     @media (max-width: 900px) {
+      .stage,
+      #sketchbook .page-content,
+      .sketch-grid > * {
+        min-width: 0;
+      }
       .sketch-grid {
         grid-template-columns: 1fr;
         gap: 24px;
       }
       .view-body .sketch-figure {
         margin-top: 0;
+      }
+      .sketch-extra pre {
+        max-width: 100%;
+        overflow-x: auto;
       }
       .contact-list {
         position: static;
