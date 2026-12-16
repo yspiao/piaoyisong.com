@@ -829,9 +829,21 @@
       color: var(--ink-2);
     }
 
+    .view-body .sketch-figure {
+      margin-top: 6px;
+    }
+
     .sketch-figure figcaption {
       text-align: right;
       margin-top: 10px;
+    }
+
+    .sketch-grid > .sketch-extra {
+      grid-column: 1 / -1;
+    }
+
+    .sketch-extra pre {
+      overflow-x: auto;
     }
 
     .sketch-extra-label {
@@ -918,6 +930,9 @@
       .sketch-grid {
         grid-template-columns: 1fr;
         gap: 24px;
+      }
+      .view-body .sketch-figure {
+        margin-top: 0;
       }
       .contact-list {
         position: static;
@@ -2116,6 +2131,7 @@
 
                 <div class="sketch-extra">
                   <p class="sketch-extra-label">text:</p>
+                  <br>  
                   <pre>Go  find         percussionists  and    record         them        .      .</pre>
                   <br>  
                   <br>
